@@ -1,10 +1,10 @@
-<img src="assets/hero.svg" alt="정덕환, Backend Developer. 커밋 328개를 실제 커밋한 시각에 점으로 찍은 하루 24시간의 하늘" width="100%">
+<img src="assets/hero.svg" alt="커밋 328개를 실제 커밋한 시각에 점으로 찍은 하루 24시간의 하늘" width="100%">
 
 <sub>점 하나가 commit 하나입니다. 가로는 commit한 시각, 위에서 아래로 갈수록 최근입니다.</sub>
 
-### AI가 틀려도 멈추지 않는 서비스를 만드는 Backend Developer, 정덕환입니다.
+### 하고 싶은거 만들고 있습니다.
 
-경북대학교에서 글로벌소프트웨어융합을 전공하고, 카카오테크 캠퍼스 4기로 팀 서비스를 만들었습니다. Python과 FastAPI로 API를 만들고, LLM을 서비스에 붙이고, 배포까지 직접 합니다.
+경북대학교 글로벌소프트웨어융합전공 22학번 정덕환
 
 [Instagram](https://www.instagram.com/11.11_dh/) · [solved.ac](https://solved.ac/u/ghjnm1289) · [Projects](#projects) · [Side Project](#side-project) · [Tech Stack](#tech-stack) · [Stats](#stats)
 
@@ -21,7 +21,7 @@
 | **2025.12** | 시스템프로그래밍 팀 프로젝트 Team Lead, MAZE TAG |
 | **2025.11** | <img src="assets/icon-diary.png" alt="" width="20" align="top"> AI-conic 해커톤 **우수상**, 감정일기 |
 | **2025** | <img src="assets/icon-photomoa.png" alt="" width="20" align="top"> SW교육원 창업해커톤 경진대회 **최우수상**, PhotoMoA |
-| **2023.01 – 03** | [백준](https://github.com/1111-dh/baekjoon_python) 문제 풀이, [Unity Flappy Bird](https://github.com/1111-dh/Unity_flappybird) 클론 |
+| **2023.08 – 2025.02** | 육군 병장 만기전역 |
 | **2022** | 경북대학교 컴퓨터학부 글로벌소프트웨어융합전공 입학 |
 
 <br>
@@ -161,9 +161,8 @@ GitHub repo와 배포 주소를 넣으면 실제 화면을 녹화해 발표용 �
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-<img src="assets/stats-light.svg" alt="최근 1년 GitHub 기여 수, 활동한 날, merge된 PR, 공개 저장소, 월별 기여 수와 언어 비율" width="100%">
+<img src="assets/stats-light.svg" alt="최근 1년 GitHub 기여 수, 활동한 날, merge된 PR, 공개 저장소, 월별 기여 수와 언어 비율" width="70%">
 </picture>
 
-<sub>최근 1년 기준이고 매주 자동으로 갱신됩니다. Merged PRs와 Public repos는 전체 기간이며, Languages에서 Unity 저장소는 뺐습니다.</sub>
 
-<a href="https://solved.ac/u/ghjnm1289"><img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=ghjnm1289" alt="solved.ac ghjnm1289 프로필" width="350"></a>
+<a href="https://solved.ac/u/ghjnm1289"><img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=ghjnm1289" alt="solved.ac ghjnm1289 프로필" width="300"></a>
