@@ -14,6 +14,7 @@
 
 | When | What |
 |:--|:--|
+| **2026.12** | <img src="assets/icon-daejabo.png" alt="" width="20" align="top"> 학생총회 온라인 대자보, 경북대학교 자유발언 |
 | **2026.11** | <img src="assets/icon-demoday.png" alt="" width="20" align="top"> 경북대학교 컴퓨터학부 해커톤, DemoDay |
 | **2026.05 – 11** | <img src="assets/icon-anjeong.png" alt="" width="20" align="top"> 카카오테크 캠퍼스 4기, 안정형 |
 | **2026.04 – 05** | <img src="assets/icon-aiya.png" alt="" width="20" align="top"> 종합설계프로젝트, AIYA |
@@ -26,6 +27,26 @@
 <br>
 
 ## Projects
+
+<table>
+<tr>
+<td width="46%"><a href="https://1228daejabo-production.up.railway.app"><img src="assets/daejabo.jpg" alt="경북대학교 자유발언 첫 화면. 화면 속 글은 모두 예시" width="100%"></a></td>
+<td width="54%">
+<img src="assets/icon-daejabo.png" alt="" width="28" align="top">&nbsp; <b><a href="https://1228daejabo-production.up.railway.app">경북대학교 자유발언</a></b><br>
+<sub>2026 학생총회 온라인 대자보, 2인 팀, Full-stack</sub><br><br>
+학생총회에서 못다 한 말을 A4 대자보로 붙이고 읽는 사이트입니다. 학생 개인이 만든 비공식 사이트입니다.<br><br>
+<sub>React, TypeScript, Java, Spring Boot, PostgreSQL</sub>
+</td>
+</tr>
+</table>
+
+- 휴대폰과 PC에서 줄바꿈까지 똑같은 A4 대자보 화면을 만들었습니다. 긴 글은 글자를 줄이지 않고 여러 장으로 나눕니다.
+- 화면 그대로 이미지와 PDF로 저장합니다. 추가 라이브러리나 서버 전송 없이 브라우저에서 바로 만듭니다.
+- 운영진이 글을 찾고, 공지를 띄우고, 방문자 수를 보는 Admin 화면과 API를 만들었습니다.
+
+<sub>Typography & Animation courtesy of <a href="https://dhsh.in/">EdenGloria</a></sub>
+
+<br>
 
 <table>
 <tr>
