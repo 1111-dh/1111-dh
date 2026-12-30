@@ -32,7 +32,7 @@
 <tr>
 <td width="46%"><a href="https://1228daejabo-production.up.railway.app"><img src="assets/daejabo.jpg" alt="경북대학교 자유발언 첫 화면. 화면 속 글은 모두 예시" width="100%"></a></td>
 <td width="54%">
-<img src="assets/icon-daejabo.png" alt="" width="28" align="top">&nbsp; <b><a href="https://1228daejabo-production.up.railway.app">경북대학교 자유발언</a></b><br>
+<img src="assets/icon-daejabo.png" alt="" width="28" align="top">&nbsp; <b><a href="https://github.com/Y-Jimin/1228_daejabo">경북대학교 자유발언</a></b><br>
 <sub>2026 학생총회 온라인 대자보, 2인 팀, Full-stack</sub><br><br>
 학생총회에서 못다 한 말을 A4 대자보로 붙이고 읽는 사이트입니다. 학생 개인이 만든 비공식 사이트입니다.<br><br>
 <sub>React, TypeScript, Java, Spring Boot, PostgreSQL</sub>
